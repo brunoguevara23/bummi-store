@@ -361,7 +361,7 @@ function App() {
     <main>
       <header className="topbar">
         <a href="#" className="brand" onClick={() => setVista('tienda')}>
-          BUMMI <span>BEAUTY STORE</span>
+          BUMMI <span>STORE</span>
         </a>
 
         <nav>
