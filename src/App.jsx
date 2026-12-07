@@ -3,7 +3,7 @@ import { useEffect, useState } from 'react'
 import { supabase } from './supabase'
 import './App.css'
 
-const WHATSAPP = '51946069002'
+const WHATSAPP = '51932558864'
 const BUCKET = 'product-images'
 
 function App() {
